@@ -1,0 +1,10 @@
+
+[project]
+name = "quectosofttech-adminandlegal-autonomous-agentic-ai"
+version = "0.1.0"
+description = "Autonomous Legal & Administration Division for Quectosoft Technologies LLP"
+requires-python = ">=3.12"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
